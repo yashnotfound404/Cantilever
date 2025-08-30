@@ -1,0 +1,30 @@
+# Monorepo-wide ignores
+
+# Node dependencies (any depth)
+**/node_modules/
+
+# Environment files (any depth)
+**/.env
+**/.env.*
+# Keep example env files
+!**/.env.example
+!**/.env*.example
+
+# Common build outputs
+**/dist/
+**/build/
+**/.cache/
+**/.next/
+**/.vite/
+
+# Logs
+**/*.log
+**/npm-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
